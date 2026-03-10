@@ -1,0 +1,19 @@
+<svg width="640" height="420" viewBox="0 0 640 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DAF3F4"/>
+      <stop offset="1" stop-color="#EEF9F9"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" rx="28" fill="url(#bg)"/>
+  <rect x="86" y="118" width="468" height="208" rx="24" fill="#F8FEFF"/>
+  <rect x="122" y="236" width="128" height="64" rx="10" fill="#0F7F86"/>
+  <rect x="256" y="236" width="128" height="64" rx="10" fill="#1A9098"/>
+  <rect x="390" y="236" width="128" height="64" rx="10" fill="#23A2A9"/>
+  <rect x="160" y="166" width="128" height="64" rx="10" fill="#1A9098"/>
+  <rect x="294" y="166" width="128" height="64" rx="10" fill="#0F7F86"/>
+  <rect x="200" y="146" width="220" height="12" rx="6" fill="#8ED6DA"/>
+  <path d="M168 258H204" stroke="#DFF9FA" stroke-width="6" stroke-linecap="round"/>
+  <path d="M302 258H338" stroke="#DFF9FA" stroke-width="6" stroke-linecap="round"/>
+  <path d="M436 258H472" stroke="#DFF9FA" stroke-width="6" stroke-linecap="round"/>
+</svg>

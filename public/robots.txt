@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://conticare.in/sitemap.xml

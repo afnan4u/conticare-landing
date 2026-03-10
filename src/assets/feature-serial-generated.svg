@@ -1,0 +1,41 @@
+<svg width="1200" height="700" viewBox="0 0 1200 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D9EEF5"/>
+      <stop offset="1" stop-color="#F2F8FB"/>
+    </linearGradient>
+    <linearGradient id="seal" x1="280" y1="210" x2="950" y2="540" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2B7EA7"/>
+      <stop offset="1" stop-color="#1C6589"/>
+    </linearGradient>
+    <filter id="shadow" x="160" y="140" width="860" height="460" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="24"/>
+      <feGaussianBlur stdDeviation="24"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.08 0 0 0 0 0.22 0 0 0 0 0.31 0 0 0 0.25 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_1"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_1" result="shape"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="700" rx="32" fill="url(#bg)"/>
+  <g filter="url(#shadow)">
+    <rect x="230" y="190" width="740" height="310" rx="42" fill="url(#seal)"/>
+    <rect x="280" y="236" width="640" height="44" rx="22" fill="#77B5D3" fill-opacity="0.5"/>
+    <rect x="280" y="310" width="400" height="34" rx="17" fill="#DDEFF8" fill-opacity="0.75"/>
+    <rect x="280" y="360" width="560" height="102" rx="24" fill="#114D6D" fill-opacity="0.55"/>
+    <rect x="322" y="390" width="34" height="44" rx="7" fill="#E4F2F8"/>
+    <rect x="370" y="390" width="34" height="44" rx="7" fill="#E4F2F8"/>
+    <rect x="418" y="390" width="34" height="44" rx="7" fill="#E4F2F8"/>
+    <rect x="466" y="390" width="34" height="44" rx="7" fill="#E4F2F8"/>
+    <rect x="514" y="390" width="34" height="44" rx="7" fill="#E4F2F8"/>
+    <rect x="562" y="390" width="34" height="44" rx="7" fill="#E4F2F8"/>
+    <rect x="610" y="390" width="34" height="44" rx="7" fill="#E4F2F8"/>
+    <rect x="658" y="390" width="34" height="44" rx="7" fill="#E4F2F8"/>
+    <rect x="706" y="390" width="34" height="44" rx="7" fill="#E4F2F8"/>
+    <circle cx="860" cy="410" r="36" fill="#DDEFF8"/>
+    <path d="M844 410H876" stroke="#1F6588" stroke-width="6" stroke-linecap="round"/>
+    <path d="M860 394V426" stroke="#1F6588" stroke-width="6" stroke-linecap="round"/>
+  </g>
+</svg>
